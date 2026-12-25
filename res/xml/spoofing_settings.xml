@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="Spoofing">
+
+    <SwitchPreference
+        android:key="play_integrity_spoof"
+        android:title="Play Integrity spoofing"
+        android:summary="Spoof certified device properties for GmsCore Play Integrity"
+        settings:controller="com.android.settings.system.PlayIntegrityPreferenceController"/>
+
+    <SwitchPreference
+        android:key="play_integrity_vending"
+        android:title="Spoof Play Store"
+        android:summary="Also spoof certified device properties for Google Play Store"
+        settings:controller="com.android.settings.system.PlayIntegrityVendingPreferenceController"/>
+
+    <SwitchPreference
+        android:key="play_integrity_photos"
+        android:title="Spoof Google Photos"
+        android:summary="Spoof Pixel XL for unlimited original-quality backup"
+        settings:controller="com.android.settings.system.PlayIntegrityPhotosPreferenceController"/>
+
+    <SwitchPreference
+        android:key="hide_dev_options"
+        android:title="Hide Developer Options"
+        android:summary="Hide Developer Options and USB Debugging status from apps"
+        settings:controller="com.android.settings.system.HideDevOptionsPreferenceController"/>
+
+    <SwitchPreference
+        android:key="play_integrity_keybox"
+        android:title="Custom Keybox (TrickyStore)"
+        android:summary="Use imported keybox.xml for hardware key attestation"
+        settings:controller="com.android.settings.system.KeyboxPreferenceController"/>
+
+    <Preference
+        android:key="play_integrity_denylist"
+        android:title="Play Integrity Denylist"
+        android:summary="Select apps to hide Developer Options and ADB from"
+        android:fragment="com.android.settings.system.PlayIntegrityDenylistFragment"/>
+
+    <Preference
+        android:key="play_integrity_load_keybox"
+        android:title="Load Keybox file"
+        android:summary="Import keybox.xml from storage without root">
+        <intent
+            android:targetPackage="com.android.settings"
+            android:targetClass="com.android.settings.system.LoadKeyboxActivity"/>
+    </Preference>
+</PreferenceScreen>

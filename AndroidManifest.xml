@@ -4574,5 +4574,9 @@
         </activity>
 
         <!-- This is the longest AndroidManifest.xml ever. -->
+        <activity
+            android:name=".system.LoadKeyboxActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
     </application>
 </manifest>
